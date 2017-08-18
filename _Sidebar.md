@@ -1,3 +1,3 @@
 - [Installation](Installation)
-- [Getting Start](Getting Start)
+- [Getting Start](Getting-Start)
 
