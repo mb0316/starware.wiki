@@ -5,16 +5,23 @@ After finish the installation, you can start the program now.
 For your convenience, config .bash_profile source code.
 ```bash
 > echo "export STARPATH='your_starware_directory'" >> ~/.bash_profile
+> source ~/.bash_profile
 ```
 
 For example,
 ```bash
 > echo "export STARPATH='~/starware/'" >> ~/.bash_profile
+> source ~/.bash_profile
+```
+
+Check the directory,
+```bash
+> echo $STARPATH
 ```
 
 Make an alias that move to the directory,
 ```bash
-> echo "alias star='$(STARPATH)'" >> ~/.bash_profile
+> echo "alias star='cd $(STARPATH)'" >> ~/.bash_profile
 ```
 
 ## Starting program
