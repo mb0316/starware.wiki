@@ -10,6 +10,6 @@ This program also provides the half-life measurement, time correlated gamma-ray 
 
 The data format is *.mat just like RADWARE data format.
 
-(32MB for 4096X4096 with short type integer and 64MB for 4096X4096 with int type integer.)
+(_32MB for 4096X4096 with short type integer and 64MB for 4096X4096 with int type integer._)
 
 Please contact mb0316@nuclear.korea.ac.kr if you have any problem or question.
