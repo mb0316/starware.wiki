@@ -7,12 +7,12 @@ First, one can get this program through https://github.com/mb0316/starware .
 
 If you are using GitHub, follow the procedure below.
 
-##1. (only when using GitHub) make a directory for the installation such as:
+## 1. (only when using GitHub) make a directory for the installation such as:
 
 ```bash
 > mkdir ~/STARWARE
 ```
-##2. (only when using GitHub) move to the directory and clone source files:
+## 2. (only when using GitHub) move to the directory and clone source files:
 
 ```bash
 > cd ~/STARWARE
@@ -20,7 +20,7 @@ If you are using GitHub, follow the procedure below.
 ```bash
 > git clone https://github.com/mb0316/starware.git
 ```
-##3. make a build directory to compile and move to this directory:
+## 3. make a build directory to compile and move to this directory:
 
 ```bash
 > mkdir build
@@ -28,14 +28,14 @@ If you are using GitHub, follow the procedure below.
 ```
 > cd build
 ```
-##4. do cmake:
+## 4. do cmake:
 
 ```bash
 > cmake ..
 ```
-##5. start compiling using makefile:
+## 5. start compiling using makefile:
 
 ```bash
 > make
 ```
-##6. the library file is now built and the installation is finished.
+## 6. the library file is now built and the installation is finished.
