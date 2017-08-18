@@ -25,7 +25,7 @@ If you are using GitHub, follow the procedure below.
 ```bash
 > mkdir build
 ```
-```
+```bash
 > cd build
 ```
 ## 4. do cmake:
