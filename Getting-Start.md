@@ -51,7 +51,7 @@ Click Open function in File banner on the left-top.
 
 Select the data file you want to analyze.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6659.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6660.png" alt="Drawing" style="width: 500px;"/>
 
 Now you are ready to start.
 
