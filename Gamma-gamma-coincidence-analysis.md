@@ -24,11 +24,11 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 5. press GATE button on the right side.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6665.png" alt="Drawing" style="width: 100px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6666.png" alt="Drawing" style="width: 100px;"/>
 
 Printed gate information has been disappeared.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6666.png" alt="Drawing" style="width: 100px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6667.png" alt="Drawing" style="width: 100px;"/>
 
 In the second tab named Gated Spectrum, you can check the result.
 
@@ -39,8 +39,8 @@ If you have a mistake and want to remove the present condition, 7th double-click
 
 7. y-axis is also valid to set the gate conditions.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6667.png" alt="Drawing" style="width: 100px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6668.png" alt="Drawing" style="width: 100px;"/>
 
 8. using OPEN SPEC. button in Gated Spectrum tab, you can load other gated spectrum and compare.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6668.png" alt="Drawing" style="width: 100px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6669.png" alt="Drawing" style="width: 100px;"/>
