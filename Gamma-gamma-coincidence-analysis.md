@@ -20,7 +20,7 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 <img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6664.png" alt="Drawing" style="width: 100px;"/>
 
-"(All 6 conditions should be set.)"
+**`(All 6 conditions should be set.)`**
 
 5. press GATE button on the right side.
 
