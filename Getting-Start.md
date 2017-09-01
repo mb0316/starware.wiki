@@ -19,30 +19,15 @@ Check the directory,
 > echo $STARPATH
 ```
 
-Make an alias that move to the directory,
+Make an alias to start the program directly,
 ```bash
-> echo "alias star='cd $(STARPATH)'" >> ~/.bash_profile
+> echo "alias star='$(STARPATH)/starware'" >> ~/.bash_profile
 ```
 
 ## Starting program
-Redirect to the home directory of your STARWARE.
+Start the program with the alias just you made.
 ```bash
 > star
-```
-
-Check the directory,
-```bash
-> ls
-```
-
-You may find two source files:
-
-* starware.cpp : a source file to start the program.
-* rootlogon.C : rootlogon source file. This file helps to load the external library file just you made. If you have any change regarding rootlogon in .rootrc, you should be careful and modifiy the .rootrc file before you start.
-
-Type as follow:
-```bash
-> root starware.cpp
 ```
 
 The program starts and the interface shows like below:
