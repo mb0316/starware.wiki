@@ -22,22 +22,16 @@ If you are using GitHub, follow the procedure below.
 > git clone https://github.com/mb0316/starware.git
 ```
 ## Building STARWARE program
-Make a build directory to compile and move to this directory:
+Start installation with installation.sh:
 ```bash
-> mkdir build
-```
-```bash
-> cd build
+> ./installation.sh
 ```
 
-Do cmake:
+It will automatically build cmakefiles and makefiles.
+
+Check the directory for the installation:
 ```bash
-> cmake ..
+> ls
 ```
 
-Start compiling using makefile:
-```bash
-> make
-```
-
-The library file is now built and the installation is finished.
+There will be "starware" executable file in the top directory.
