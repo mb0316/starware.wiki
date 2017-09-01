@@ -21,7 +21,7 @@ Check the directory,
 
 Make an alias to start the program directly,
 ```bash
-> echo "alias star='$(STARPATH)/starware'" >> ~/.bash_profile
+> echo "alias star='${STARPATH}/starware'" >> ~/.bash_profile
 ```
 
 ## Starting program
