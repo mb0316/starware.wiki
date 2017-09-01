@@ -45,6 +45,6 @@ If you have a mistake and want to remove the present condition, 7th double-click
 
 8. using OPEN SPEC. button in Gated Spectrum tab, you can load other gated spectrum and compare.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6670.png" alt="Drawing" style="width: 100px;"/>
-
 <img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6671.png" alt="Drawing" style="width: 100px;"/>
+
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6672.png" alt="Drawing" style="width: 100px;"/>
