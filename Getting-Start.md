@@ -2,7 +2,7 @@
 After finish the installation, you can start the program now.
 
 ## Setting configuration
-For your convenience, config .bash_profile source code.
+For your convenience, modify .bash_profile source code.
 ```bash
 > echo "export STARPATH='your_starware_directory'" >> ~/.bash_profile
 > source ~/.bash_profile
