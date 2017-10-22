@@ -2,6 +2,7 @@
 **`Before you start, ROOT and CMAKE programs should be installed in your local computer.`**
 
 **`Strongly recommend to install ROOT6(6.08, 6.09, 6.10) and CMAKE3.8.`**
+**`This program supports ROOT v5.34 but a lot of warning message will appear during the installation.`**
 
 ## How to get source file.
 
@@ -29,7 +30,7 @@ Start installation with installation.sh:
 
 It will automatically build cmakefiles and makefiles.
 
-Check the directory for the installation:
+Check the directory for the completion of the installation:
 ```bash
 > ls
 ```
