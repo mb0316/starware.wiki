@@ -3,7 +3,7 @@
 
 **`Strongly recommend to install ROOT6(6.08, 6.09, 6.10) and CMAKE3.8.`**
 
-**`This program supports ROOT v5.34 but a lot of warning message will appear during the installation.`**
+**`This program supports ROOT v5.34 but a lot of warning messages will appear during the installation.`**
 
 ## How to get source file.
 
