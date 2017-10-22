@@ -32,7 +32,7 @@ Start the program with the alias just you made.
 
 The program starts and the interface shows like below:
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6655.jpg" alt="Drawing" style="width: 500px;"/>
+<img src="https://drive.google.com/file/d/0B7gZCIaBpN2LRXhmTVJObndDM00/view?usp=sharing" alt="Drawing" style="width: 500px;"/>
 
 (The GUI interface may change for different distributed version.)
 
