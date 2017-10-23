@@ -1,9 +1,9 @@
 # Installation
 **`Before you start, ROOT and CMAKE programs should be installed in your local computer.`**
 
-**`Strongly recommend to install ROOT6(6.08, 6.09, 6.10) and CMAKE3.8.`**
+**`Strongly recommend to install ROOT6(v6.06, v6.08, v6.09, v6.10 and above) and CMAKE3.8.`**
 
-**`This program supports ROOT v5.34 but a lot of warning messages will appear during the installation.`**
+**`This program also supports ROOT v5.34 but warning messages will appear during the installation.`**
 
 ## How to get source file.
 
@@ -24,7 +24,7 @@ If you are using GitHub, follow the procedure below.
 > git clone https://github.com/mb0316/starware.git
 ```
 ## Building STARWARE program
-Start installation with installation.sh:
+Move to the sub-directory and start installation with installation.sh:
 ```bash
 > ./installation.sh
 ```
