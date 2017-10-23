@@ -12,21 +12,19 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 3. using double-clicking of the left button of your mouse, you can set the gate condition.
 
-<img src="image/2-1.png" alt="Drawing" style="width: 500px;"/>
-
 4. set gate conditions and Compton backgrounds on the left side and right side of the peak.
 
-<img src="image/2-2.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/2-1.png" alt="Drawing" style="width: 500px;"/>
 
 **`(All 6 conditions should be set.)`**
 
 5. press GATE button on the right side.
 
-<img src="image/2-3.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/2-2.png" alt="Drawing" style="width: 500px;"/>
 
 Printed gate information has been disappeared.
 
-<img src="image/2-4.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/2-3.png" alt="Drawing" style="width: 500px;"/>
 
 In the second tab named Gated Spectrum, you can check the result.
 
@@ -36,9 +34,11 @@ If you have a mistake and want to remove the present condition, 7th double-click
 
 7. y-axis is also valid to set the gate conditions.
 
-<img src="image/2-5.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/2-4.png" alt="Drawing" style="width: 500px;"/>
 
 8. using OPEN SPEC. button in Gated Spectrum tab, you can load other gated spectrum and compare.
+
+<img src="image/2-5.png" alt="Drawing" style="width: 500px;"/>
 
 <img src="image/2-6.png" alt="Drawing" style="width: 500px;"/>
 
