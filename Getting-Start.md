@@ -10,7 +10,7 @@ For your convenience, modify .bash_profile source code.
 
 For example,
 ```bash
-> echo "export STARPATH='~/starware'" >> ~/.bash_profile
+> echo "export STARPATH='~/STARWARE/starware'" >> ~/.bash_profile
 > source ~/.bash_profile
 ```
 
