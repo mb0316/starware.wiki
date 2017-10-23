@@ -41,7 +41,7 @@ Follow as shown below to load the data file:
 
 Click Open function in File banner on the left-top.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7330.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7330.png" style="width: 500px;"/>
 
 Select the data file you want to analyze.
 
