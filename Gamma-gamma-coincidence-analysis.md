@@ -4,31 +4,29 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 1. open *.mat matrix datafile with gamma-gamma coincidence.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6661.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/1-4.png" alt="Drawing" style="width: 500px;"/>
 
 (The data is taken from the 152Eu and 133Ba sources.)
 
-2. zoom the region where you want to get the gate condition.(the histogram is from TH1 class and the canvas is from TCanvas class in ROOT.)
-
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6662.png" alt="Drawing" style="width: 100px;"/>
+2. zoom the region where you want to set the gate condition. (The histogram is from TH1 class and the canvas is from TCanvas class in ROOT.)
 
 3. using double-clicking of the left button of your mouse, you can set the gate condition.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6663.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-1.png" alt="Drawing" style="width: 500px;"/>
 
 4. set gate conditions and Compton backgrounds on the left side and right side of the peak.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6664.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-2.png" alt="Drawing" style="width: 500px;"/>
 
 **`(All 6 conditions should be set.)`**
 
 5. press GATE button on the right side.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6666.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-3.png" alt="Drawing" style="width: 500px;"/>
 
 Printed gate information has been disappeared.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6667.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-4.png" alt="Drawing" style="width: 500px;"/>
 
 In the second tab named Gated Spectrum, you can check the result.
 
@@ -36,15 +34,12 @@ The result of the gated histogram is also saved in (gated_peak_value)keV.root at
 
 If you have a mistake and want to remove the present condition, 7th double-click will help you to reset the gate condition.
 
-
 7. y-axis is also valid to set the gate conditions.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6668.png" alt="Drawing" style="width: 100px;"/>
-
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6669.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-5.png" alt="Drawing" style="width: 500px;"/>
 
 8. using OPEN SPEC. button in Gated Spectrum tab, you can load other gated spectrum and compare.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6671.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-6.png" alt="Drawing" style="width: 500px;"/>
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6672.png" alt="Drawing" style="width: 100px;"/>
+<img src="image/2-7.png" alt="Drawing" style="width: 500px;"/>
