@@ -24,6 +24,8 @@ If you are using GitHub, follow the procedure below.
 > git clone https://github.com/mb0316/starware.git
 ```
 ## Building STARWARE program
+**`Before you start, please source thisroot.sh for indicating which ROOT will be used.`**
+
 Move to the sub-directory and start installation with installation.sh:
 ```bash
 > ./installation.sh
