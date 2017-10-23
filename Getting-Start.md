@@ -32,26 +32,20 @@ Start the program with the alias just you made.
 
 The program starts and the interface shows like below:
 
-<img src="https://drive.google.com/file/d/0B7gZCIaBpN2LRXhmTVJObndDM00/view?usp=sharing" alt="Drawing" style="width: 500px;"/>
-
-(The GUI interface may change for different distributed version.)
-
-The embedded RINT window will keep showing the alerts, errors, results and etc.:
-
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6656.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7328.png" alt="Drawing" style="width: 500px;"/>
 
 ## Loading a data file
 Follow as shown below to load the data file:
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6657.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7329.png" alt="Drawing" style="width: 500px;"/>
 
 Click Open function in File banner on the left-top.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6658.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7330.png" alt="Drawing" style="width: 500px;"/>
 
 Select the data file you want to analyze.
 
-<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/6660.png" alt="Drawing" style="width: 500px;"/>
+<img src="https://s3-ap-northeast-2.amazonaws.com/opentutorials-user-file/module/2987/7331.png" alt="Drawing" style="width: 500px;"/>
 
 Now you are ready to start.
 
