@@ -26,8 +26,41 @@ In this example, the condition is set by 0 to 500.
 
 In this example, two spectra are set by 0 to 500 and 0 to 200, respectively.
 
-<img src="image/3-6.png" alt="Drawing" style="width: 500px;"/>
-
 5. click "TIME DIFF" button and check the result.
 
+<img src="image/3-6.png" alt="Drawing" style="width: 500px;"/>
+
+6. to obtain the peak information such as the mean value, and netarea, you may choose two ways:
+	one is using an efficiency calibration,
+	the other is without using it.
+
+In this example, the efficiency calibration is considered.
+
+Click "EFF. OPEN" button to call the efficiency calibration data file.
+**`The efficiency calibration file is in the format of *.root. Using ROOT program, please save the TF1 fit result in ROOT file.`**
+
 <img src="image/3-7.png" alt="Drawing" style="width: 500px;"/>
+
+Set the gate conditions such as the following figure.
+
+<img src="image/3-9.png" alt="Drawing" style="width: 500px;"/>
+
+**`For this analysis, please just define two gate conditions. No background information is required.`**
+
+Click the "NET AREA" button and check the result in the second tab.
+
+<img src="image/3-10.png" alt="Drawing" style="width: 500px;"/>
+
+This result was obtained from the timing gated singles spectrum.
+
+In the following example, the netarea calculation by using the total singles spectrum will be introduced.
+
+Move to the first tab and set the gates on the second canvas.
+
+<img src="image/3-11.png" alt="Drawing" style="width: 500px;"/>
+
+Click the "NET AREA" button in the first tab and check the result in the second tab.
+
+<img src="image/3-12.png" alt="Drawing" style="width: 500px;"/>
+
+
