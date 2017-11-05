@@ -1,5 +1,6 @@
 - [Installation](Installation)
 - [Getting Start](Getting-Start)
+- [Data Format](Data-format)
 - [Gamma gamma coincidence analysis](Gamma-gamma-coincidence-analysis)
 - [Time gamma coincidence analysis](Time-gamma-coincidence-analysis)
 - [Half life measurement analysis](Half-life-measurement-analysis)
