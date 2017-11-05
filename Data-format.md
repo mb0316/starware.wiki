@@ -16,7 +16,7 @@ or
 > fwrite(YOUR_DATA_POINTER, sizeof(int), 4096, YOUR_DATA_OUTFILE_POINTER);
 ```
 
-Of cource, YOUR_DATA_POINTER is a pointer of your data array container with 4096 short or int type integers.
+Of cource, YOUR_DATA_POINTER is a pointer of your data array container with 4096 short or int type integers, and YOUR_DATA_OUTPUTFILE_POINTER is a pointer of your matrix data file.
 
 The C program command should be included in your code.
 
