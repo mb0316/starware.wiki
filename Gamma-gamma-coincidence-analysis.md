@@ -1,3 +1,5 @@
+# Gamma gamma coincidence analysis
+
 This chapter is dedicated for gamma-gamma coincidence function of STARWARE.
 
 After you successfully load the *.mat data file with gamma-gamma coincidence matrix, you can begin the analysis.
