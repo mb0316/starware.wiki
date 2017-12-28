@@ -1,5 +1,7 @@
 # Data Format
-STARWARE supports matrix data file (*.mat) which is same as RADWARE data format.
+STARWARE supports two types of data formats:
+1. matrix data file (*.mat) which is same as RADWARE data format.
+2. root data file (*.root) including a TH2 object.
 
 ## How to make matrix data file.
 The matrix file has to be 4kX4k (4096 channels for each) matrix in binary.
@@ -21,3 +23,19 @@ Of cource, YOUR_DATA_POINTER is a pointer of your data array container with 4096
 The C program command should be included in your code.
 
 Good luck!
+
+## How to make root data file.
+Using ROOT program, please store your data in TH2D object.
+An example is shown below:
+```C
+TH2D* mat = new TH2D("MAT_NAME", "", 4096, 0, 4096, 4096, 0, 4096);
+
+////////////////////////////////////////////////
+//Algorithm for building a matrix output file.//
+///////////////////////////////////////////////
+
+TFile* file = new TFile("YOUR_ROOT_OUTPUT_FILE_NAME", "RECREATE");
+file->cd();
+mat->Write();
+file->Close();
+```
