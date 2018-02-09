@@ -6,7 +6,7 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 1. open *.mat matrix datafile with gamma-gamma coincidence.
 
-<img src="image/1-4.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/1-5.png" alt="Drawing" style="width: 500px;"/>
 
 (The data is taken from the 152Eu and 133Ba sources.)
 
@@ -24,10 +24,6 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 <img src="image/2-2.png" alt="Drawing" style="width: 500px;"/>
 
-Printed gate information has been disappeared.
-
-<img src="image/2-3.png" alt="Drawing" style="width: 500px;"/>
-
 In the second tab named Gated Spectrum, you can check the result.
 
 The result of the gated histogram is also saved in (gated_peak_value)keV.root at the same directory where the data file is.
@@ -36,12 +32,12 @@ If you have a mistake and want to remove the present condition, 7th double-click
 
 7. y-axis is also valid to set the gate conditions.
 
-<img src="image/2-4.png" alt="Drawing" style="width: 500px;"/>
+<img src="image/2-3.png" alt="Drawing" style="width: 500px;"/>
 
 8. using OPEN SPEC. button in Gated Spectrum tab, you can load other gated spectrum and compare.
+
+<img src="image/2-4.png" alt="Drawing" style="width: 500px;"/>
 
 <img src="image/2-5.png" alt="Drawing" style="width: 500px;"/>
 
 <img src="image/2-6.png" alt="Drawing" style="width: 500px;"/>
-
-<img src="image/2-7.png" alt="Drawing" style="width: 500px;"/>

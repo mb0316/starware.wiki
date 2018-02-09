@@ -47,4 +47,8 @@ Select the data file you want to analyze.
 
 <img src="image/1-4.png" alt="Drawing" style="width: 500px;"/>
 
+Set bin sizes for x and y.
+
+<img src="image/1-5.png" alt="Drawing" style="width: 500px;"/>
+
 Now you are ready to start.
