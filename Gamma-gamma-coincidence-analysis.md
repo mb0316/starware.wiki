@@ -8,8 +8,6 @@ After you successfully load the *.mat data file with gamma-gamma coincidence mat
 
 <img src="image/1-5.png" alt="Drawing" style="width: 500px;"/>
 
-(The data is taken from the 152Eu and 133Ba sources.)
-
 2. zoom the region where you want to set the gate condition. (The histogram is from TH1 class and the canvas is from TCanvas class in ROOT.)
 
 3. using double-clicking of the left button of your mouse, you can set the gate condition.

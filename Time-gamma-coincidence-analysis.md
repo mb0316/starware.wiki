@@ -4,7 +4,7 @@ This chapter is dedicated for time correlated gamma-ray analysis function of STA
 
 After you successfully load the *.mat data file with time-gamma coincidence matrix, you can begin the analysis.
 
-## Time gated signles spectrum
+## Time gated singles spectrum
 
 1. open *.mat file with the time-gamma matrix.
 
